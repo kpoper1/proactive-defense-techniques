@@ -13,6 +13,9 @@ models are run with onnxruntime and the small amount of insightface glue (SCRFD
 decoding, norm_crop, emap latent, paste-back) is re-implemented here, following
 insightface/python-package (model_zoo/scrfd.py, arcface_onnx.py, inswapper.py,
 utils/face_align.py).
+Those re-implemented helpers are adapted from InsightFace
+(https://github.com/deepinsight/insightface, by Jia Guo and Jiankang Deng), whose code is
+released under the MIT License; see the LICENSE file of that repository.
 
 Licence: insightface releases these models for non-commercial research only.
 
