@@ -1,0 +1,22 @@
+# Install PyTorch FIRST (the right CUDA build for your GPU), see README step 3 / setup_env.bat.
+# Then:  pip install -r requirements.txt
+#        pip install --no-deps facenet-pytorch==2.6.0   (no-deps: otherwise it downgrades torch)
+numpy==1.26.4
+pillow==10.4.0
+opencv-python==4.10.0.84
+kornia==0.7.3
+lpips==0.1.4
+scikit-image==0.24.0
+scipy==1.13.1
+matplotlib==3.9.2
+munch==4.0.0
+gdown==5.2.0
+torchsummary==1.5.1
+tqdm
+requests
+pandas==2.2.3
+ipykernel
+# Section 26 (InSwapper + ONNX encoders; no insightface package needed)
+onnx==1.17.0
+onnxruntime==1.20.1
+onnx2torch==1.5.15

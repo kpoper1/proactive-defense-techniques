@@ -1,0 +1,10 @@
+model,cond,n,ok,clean_fail,clean_not_transferred,protected_fail,src_valid
+simswap,noise,1400,83.5,0.0,16.5,0.0,93
+simswap,blackbox,1400,83.5,0.0,16.5,0.0,93
+simswap,whitebox,1400,83.5,0.0,16.5,0.0,93
+inswapper,noise,1400,87.5,0.0,12.5,0.0,93
+inswapper,blackbox,1400,87.5,0.0,12.5,0.0,93
+inswapper,whitebox,1400,87.5,0.0,12.5,0.0,93
+ghost,noise,1400,97.5,0.0,2.5,0.0,98
+ghost,blackbox,1400,97.5,0.0,2.5,0.0,98
+ghost,whitebox,1400,97.5,0.0,2.5,0.0,98

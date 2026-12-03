@@ -1,0 +1,14 @@
+external/
+data/
+outputs/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*.png
+*.jpg
+*.jpeg
+.env
