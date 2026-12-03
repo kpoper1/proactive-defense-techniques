@@ -2,7 +2,7 @@
 
 Code and per-image results for the paper *Does the Perturbation Technique Matter? A Controlled White-Box and Black-Box Comparison of Proactive Defenses against Face Swappers and Attribute Editors*.
 
-Five perturbation techniques (`lab`, `lab3`, `rgb`, `dct`, `pv_rgb`) and two reduced-visibility variants (`dct_p`, `pv_rgb_p`) are compared in one pipeline with a fixed face mask, loss, optimizer and visibility limit, against three face swappers (SimSwap, InSwapper, GHOST) and three attribute editors (StarGAN, AttentionGAN, Fixed-Point GAN), each in a white-box and a black-box row and against a random `noise` control of the same technique.
+Seven perturbation techniques (`lab`, `lab3`, `rgb`, `dct`, `dct_p`, `pv_rgb`, `pv_rgb_p`) are compared in one pipeline with a fixed face mask, loss, optimizer and visibility limit, against three face swappers (SimSwap, InSwapper, GHOST) and three attribute editors (StarGAN, AttentionGAN, Fixed-Point GAN), each in a white-box and a black-box row and against a random `noise` control of the same technique.
 
 ## Contents
 
@@ -46,4 +46,7 @@ Face images, model weights, and the targeted objective (moving an embedding towa
 
 ## Licence
 
-MIT, see `LICENSE`. Third-party models and datasets keep their own licences.
+PolyForm Noncommercial License 1.0.0, see `LICENSE`: free for research, teaching and other
+noncommercial use with the required notice kept; commercial use needs the authors' permission.
+Portions adapted from InsightFace remain under the MIT License (see `THIRD_PARTY_NOTICES.md`).
+Third-party models and datasets keep their own licences.
